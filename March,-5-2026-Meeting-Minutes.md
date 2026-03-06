@@ -1,5 +1,3 @@
-# March, 5 2026 Meeting Minutes
-
 Group is talking about what stories to work on (organizing backlog)
 
 * Planning to complete 23 user stories, across groups of 2.
