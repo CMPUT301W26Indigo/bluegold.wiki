@@ -28,3 +28,9 @@ After the first 3:
 * Waitlist (Extension of events because it’s another list/similar to attendee list)
 
 Planned a hashmap implementation for the lists of attendees/waitlist
+
+Jordan (goat) is refactoring/reorganizing files + setting up firebase
+
+Hilda + Levi - Attendees, Waitlist, Lottery System
+Jigar + Lucia - Event
+David + Jordan - Event Organizer
