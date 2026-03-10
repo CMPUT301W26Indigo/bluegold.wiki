@@ -32,5 +32,7 @@ Planned a hashmap implementation for the lists of attendees/waitlist
 Jordan (goat) is refactoring/reorganizing files + setting up firebase
 
 Hilda + Levi - Attendees, Waitlist, Lottery System
+
 Jigar + Lucia - Event
+
 David + Jordan - Event Organizer
